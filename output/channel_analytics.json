@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-01T08:12:34.240771+00:00",
+  "generated_at": "2026-12-02T09:50:12.801210+00:00",
   "channel": {
     "channel_id": "UCD2tQfzg9giJWdcaqtma8rA",
     "title": "NOOLISAM",
     "published_at": "2021-06-25T14:53:59.672569Z",
     "subscriber_count": 415,
     "video_count": 922,
-    "view_count": 220619
+    "view_count": 220620
   },
   "summary": {
     "total_channel_subscribers": 415,
     "total_channel_videos": 922,
-    "total_channel_views": 220619,
+    "total_channel_views": 220620,
     "videos_analyzed": 10,
     "recent_total_views": 964,
     "recent_total_likes": 3,
