@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-04T20:07:28.149935+00:00",
+  "generated_at": "2026-12-05T05:23:39.440105+00:00",
   "channel": {
     "channel_id": "UCD2tQfzg9giJWdcaqtma8rA",
     "title": "NOOLISAM",
     "published_at": "2021-06-25T14:53:59.672569Z",
     "subscriber_count": 415,
     "video_count": 922,
-    "view_count": 220625
+    "view_count": 220628
   },
   "summary": {
     "total_channel_subscribers": 415,
     "total_channel_videos": 922,
-    "total_channel_views": 220625,
+    "total_channel_views": 220628,
     "videos_analyzed": 10,
-    "recent_total_views": 964,
+    "recent_total_views": 965,
     "recent_total_likes": 3,
     "recent_total_comments": 0,
-    "average_views_per_video": 96.4,
+    "average_views_per_video": 96.5,
     "average_likes_per_video": 0.3,
     "average_comments_per_video": 0.0,
     "average_channel_views_per_video": 239.29
@@ -50,7 +50,7 @@
       "video_id": "FtUV4vrIbk4",
       "title": "சிலுவைப்போர் வீரர்கள் vs. கத்தோலிக்கர்கள்",
       "published_at": "2026-08-09T13:39:19Z",
-      "views": 102,
+      "views": 103,
       "likes": 2,
       "comments": 0
     },
@@ -124,7 +124,7 @@
       "video_id": "FtUV4vrIbk4",
       "title": "சிலுவைப்போர் வீரர்கள் vs. கத்தோலிக்கர்கள்",
       "published_at": "2026-08-09T13:39:19Z",
-      "views": 102,
+      "views": 103,
       "likes": 2,
       "comments": 0
     },
